@@ -1,7 +1,6 @@
 <template>
   <div class="p-8">
     <div class="max-w-2xl mx-auto">
-
       <!-- Meta bar (edit mode) -->
       <div v-if="isEditMode" class="flex items-center gap-3 p-5 mb-6 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-sm">
         <span class="text-[10px] font-mono font-bold px-3 py-1.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900">{{ question.question_ref }}</span>
